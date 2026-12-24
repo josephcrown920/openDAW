@@ -15,7 +15,6 @@
         "@moises-ai/lib-box": "*",
         "@moises-ai/lib-dom": "*",
         "@moises-ai/lib-dsp": "*",
-        "@opendaw/lib-inference": "*",
         "@moises-ai/lib-jsx": "*",
         "@moises-ai/lib-midi": "*",
         "@moises-ai/lib-runtime": "*",
@@ -27,12 +26,13 @@
         "@moises-ai/studio-enums": "*",
         "@moises-ai/studio-p2p": "*",
         "@moises-ai/studio-scripting": "*",
+        "@opendaw/lib-inference": "*",
         "@types/d3-force": "^3.0.10",
         "d3-force": "^3.0.0",
         "dropbox": "^10.34.0",
         "force-graph": "^1.50.1",
         "jszip": "^3.10.1",
-        "markdown-it": "^14.1.0",
+        "markdown-it": "^14.3.3",
         "markdown-it-table": "^4.1.1",
         "mediabunny": "^1.0.3",
         "monaco-editor": "^0.54.0"
@@ -44,7 +44,7 @@
         "@types/node": "^22.15.18",
         "eslint": "^8.57.0",
         "sass": "^1.88.0",
-        "vite": "^7.0.2",
+        "vite": "^7.3.8",
         "vite-plugin-compression": "^0.5.1",
         "vite-plugin-cross-origin-isolation": "^0.1.6"
     }

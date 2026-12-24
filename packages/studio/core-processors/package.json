@@ -25,6 +25,6 @@
     "devDependencies": {
         "@opendaw/eslint-config": "*",
         "@opendaw/typescript-config": "*",
-        "vitest": "^1.6.0"
+        "vitest": "^5.1.2"
     }
 }

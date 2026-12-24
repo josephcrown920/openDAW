@@ -35,7 +35,7 @@
         "@moises-ai/studio-adapters": "*",
         "@moises-ai/studio-boxes": "*",
         "sass": "^1.77.0",
-        "vite": "^7.0.2",
-        "vitest": "^3.1.3"
+        "vite": "^7.3.8",
+        "vitest": "^5.1.2"
     }
 }
